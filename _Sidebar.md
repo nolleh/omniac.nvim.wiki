@@ -1,0 +1,11 @@
+[Home](https://github.com/nolleh/omniac.nvim/wiki/Home)
+
+- [Getting started](https://github.com/nolleh/omniac.nvim/wiki/Getting-Started)
+- [Configuration](https://github.com/nolleh/omniac.nvim/wiki/Configuration)
+- [Commands and keymaps](https://github.com/nolleh/omniac.nvim/wiki/Commands-and-Keymaps)
+- [Prompt context](https://github.com/nolleh/omniac.nvim/wiki/Prompt-Context)
+- [Sessions and models](https://github.com/nolleh/omniac.nvim/wiki/Sessions-and-Models)
+- [Plans and tool output](https://github.com/nolleh/omniac.nvim/wiki/Plans-and-Tool-Output)
+- [Change review](https://github.com/nolleh/omniac.nvim/wiki/Change-Review)
+- [Troubleshooting](https://github.com/nolleh/omniac.nvim/wiki/Troubleshooting)
+- [Development](https://github.com/nolleh/omniac.nvim/wiki/Development)
